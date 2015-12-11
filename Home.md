@@ -10,3 +10,6 @@ https://www.youtube.com/watch?v=2-MBfn8XjIU
 
 Justin Bieber - What Do You Mean?
 https://www.youtube.com/watch?v=DK_0jXPuIr0
+
+Justin Bieber - Sorry (PURPOSE : The Movement)
+https://www.youtube.com/watch?v=fRh_vgS2dFE
