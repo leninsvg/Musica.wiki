@@ -1,5 +1,4 @@
 Welcome to the Musica wiki!
-![win_20151110_23_05_27_pro](https://cloud.githubusercontent.com/assets/13632034/11743212/d67c4562-9fd3-11e5-9c93-46e34ceae8ac.jpg)
 
 https://www.youtube.com/watch?v=nSDgHBxUbVQ
 
