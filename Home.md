@@ -1,5 +1,5 @@
 Welcome to the Musica wiki!
-
+![](C:\Users\Lenin\Pictures\Camera Roll)
 
 https://www.youtube.com/watch?v=nSDgHBxUbVQ
 
