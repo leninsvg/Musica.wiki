@@ -6,6 +6,7 @@ https://www.youtube.com/watch?v=nSDgHBxUbVQ
 Wiz Khalifa - See You Again ft. Charlie Puth [Official Video] Furious 7 Soundtrack
 https://www.youtube.com/watch?v=RgKAFK5djSk
 
+Meghan Trainor - Like I'm Gonna Lose You ft. John Legend
 https://www.youtube.com/watch?v=2-MBfn8XjIU
 
 Justin Bieber - What Do You Mean?
