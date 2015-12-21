@@ -14,3 +14,9 @@ https://www.youtube.com/watch?v=DK_0jXPuIr0
 
 Justin Bieber - Sorry (PURPOSE : The Movement)
 https://www.youtube.com/watch?v=fRh_vgS2dFE
+
+Calvin Harris - Outside ft. Ellie Goulding
+https://www.youtube.com/watch?v=J9NQFACZYEU&list=RDDK_0jXPuIr0&index=39
+
+Fall Out Boy - Centuries (Hyperlapse Edition)
+https://www.youtube.com/watch?v=sCbS-TLEoRA&index=32&list=PLFao4SbVn-jzZTOnP6DreErD6dMWaH7xa
