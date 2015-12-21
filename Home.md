@@ -20,3 +20,6 @@ https://www.youtube.com/watch?v=J9NQFACZYEU&list=RDDK_0jXPuIr0&index=39
 
 Fall Out Boy - Centuries (Hyperlapse Edition)
 https://www.youtube.com/watch?v=sCbS-TLEoRA&index=32&list=PLFao4SbVn-jzZTOnP6DreErD6dMWaH7xa
+
+Sam Smith - I'm Not The Only One
+https://www.youtube.com/watch?v=nCkpzqqog4k&list=RDDK_0jXPuIr0&index=34
