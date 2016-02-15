@@ -1,5 +1,8 @@
 ##Welcome to the Musica wiki!
 
+American Authors - Best Day Of My Life
+https://www.youtube.com/watch?v=Y66j_BUCBMY&list=RD47dtFZ8CFo8&index=27
+
 Justin Timberlake - What Goes Around...Comes Around
 https://www.youtube.com/watch?v=TOrnUquxtwA&index=6&list=RD6JnGBs88sL0
 
