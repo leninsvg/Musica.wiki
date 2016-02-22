@@ -1,5 +1,8 @@
 ##Welcome to the Musica wiki!
 
+Linkin Park - In The End (Official Video)
+https://www.youtube.com/watch?v=eVTXPUF4Oz4&list=RDuxUATkpMQ8A&index=27
+
 Jimmy Eat World - The Middle
 https://www.youtube.com/watch?v=oKsxPW6i3pM&index=25&list=RDuxUATkpMQ8A
 
