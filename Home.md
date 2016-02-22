@@ -1,5 +1,8 @@
 ##Welcome to the Musica wiki!
 
+Green Day - "Stray Heart" (Official Video)
+https://www.youtube.com/watch?v=sN0b-adUt9I&list=RDuxUATkpMQ8A&index=27
+
 Linkin Park - In The End (Official Video)
 https://www.youtube.com/watch?v=eVTXPUF4Oz4&list=RDuxUATkpMQ8A&index=27
 
