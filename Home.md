@@ -1,5 +1,8 @@
 ##Welcome to the Musica wiki!
 
+Jimmy Eat World - The Middle
+https://www.youtube.com/watch?v=oKsxPW6i3pM&index=25&list=RDuxUATkpMQ8A
+
 The All-American Rejects - Gives You Hell (Full Narrative Version)
 https://www.youtube.com/watch?v=uxUATkpMQ8A&index=16&list=RDC6MOKXm8x50
 
