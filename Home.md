@@ -1,8 +1,5 @@
 ##Welcome to the Musica wiki!
 
-Linkin Park - In The End (Official Video)
-https://www.youtube.com/watch?v=eVTXPUF4Oz4&list=RDuxUATkpMQ8A&index=27
-
 Avril Lavigne - What The Hell
 https://www.youtube.com/watch?v=tQmEd_UeeIk&list=RDuxUATkpMQ8A&index=27
 
