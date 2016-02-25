@@ -1,5 +1,8 @@
 ##Welcome to the Musica wiki!
 
+Panic! At The Disco: I Write Sins Not Tragedies [OFFICIAL VIDEO]
+https://www.youtube.com/watch?v=vc6vs-l5dkc&list=RDAlh6iIvVN9o&index=7
+
 Maroon 5 - Sunday Morning
 https://www.youtube.com/watch?v=S2Cti12XBw4&list=PLIXR_3Q6owLZlOOIWrHRLgNd9y4KFYjlr&index=10
 
