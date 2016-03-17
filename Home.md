@@ -1,4 +1,6 @@
 ##Welcome to the Musica wiki!
+Coldplay - Paradise (Official Video)
+https://www.youtube.com/watch?v=1G4isv_Fylg&index=27&list=RDRB-RcX5DS5A
 
 Panic! At The Disco: I Write Sins Not Tragedies [OFFICIAL VIDEO]
 https://www.youtube.com/watch?v=vc6vs-l5dkc&list=RDAlh6iIvVN9o&index=7
