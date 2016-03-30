@@ -1,4 +1,7 @@
 ##Welcome to the Musica wiki!
+The Killers - Human
+https://www.youtube.com/watch?v=RIZdjT1472Y&list=RDRIZdjT1472Y#t=0
+
 Coldplay - Paradise (Official Video)
 https://www.youtube.com/watch?v=1G4isv_Fylg&index=27&list=RDRB-RcX5DS5A
 
