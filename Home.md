@@ -1,4 +1,8 @@
 ##Welcome to the Musica wiki!
+
+F.R. David - Words don't come easy - High Quality Official 
+https://www.youtube.com/watch?v=PTsSk0r_Tq8&list=PLCqukCFvcNBKN4okn9OFCQZvkFdbki2vH&index=5
+
 The Killers - Human
 https://www.youtube.com/watch?v=RIZdjT1472Y&list=RDRIZdjT1472Y#t=0
 
