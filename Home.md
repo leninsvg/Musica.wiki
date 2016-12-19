@@ -71,3 +71,6 @@ https://www.youtube.com/watch?v=L8eRzOYhLuw&index=28&list=RDDK_0jXPuIr0
 
 Sam Smith - I'm Not The Only One
 https://www.youtube.com/watch?v=nCkpzqqog4k&list=RDDK_0jXPuIr0&index=34
+
+Europe - The Final Countdown (Official Video)
+https://www.youtube.com/watch?v=9jK-NcRmVcw&list=PL3485902CC4FB6C67&index=7
