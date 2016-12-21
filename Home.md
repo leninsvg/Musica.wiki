@@ -77,3 +77,6 @@ https://www.youtube.com/watch?v=9jK-NcRmVcw&list=PL3485902CC4FB6C67&index=7
 
 Queen - Bohemian Rhapsody (Official Video)
 https://www.youtube.com/watch?v=fJ9rUzIMcZQ&index=14&list=RDdQw4w9WgXcQ
+
+Cyndi Lauper - Girls Just Want To Have Fun (Official Video)
+https://www.youtube.com/watch?v=PIb6AZdTr-A&list=RDdQw4w9WgXcQ&index=21
