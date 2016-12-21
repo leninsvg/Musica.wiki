@@ -83,3 +83,6 @@ https://www.youtube.com/watch?v=PIb6AZdTr-A&list=RDdQw4w9WgXcQ&index=21
 
 MC Hammer - U Can't Touch This
 https://www.youtube.com/watch?v=otCpCn0l4Wo&index=27&list=RDdQw4w9WgXcQ
+
+The White Stripes - 'Seven Nation Army'
+https://www.youtube.com/watch?v=0J2QdDbelmY&list=RDdQw4w9WgXcQ&index=27
