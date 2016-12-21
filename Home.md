@@ -80,3 +80,6 @@ https://www.youtube.com/watch?v=fJ9rUzIMcZQ&index=14&list=RDdQw4w9WgXcQ
 
 Cyndi Lauper - Girls Just Want To Have Fun (Official Video)
 https://www.youtube.com/watch?v=PIb6AZdTr-A&list=RDdQw4w9WgXcQ&index=21
+
+MC Hammer - U Can't Touch This
+https://www.youtube.com/watch?v=otCpCn0l4Wo&index=27&list=RDdQw4w9WgXcQ
