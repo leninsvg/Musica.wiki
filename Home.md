@@ -74,3 +74,6 @@ https://www.youtube.com/watch?v=nCkpzqqog4k&list=RDDK_0jXPuIr0&index=34
 
 Europe - The Final Countdown (Official Video)
 https://www.youtube.com/watch?v=9jK-NcRmVcw&list=PL3485902CC4FB6C67&index=7
+
+Queen - Bohemian Rhapsody (Official Video)
+https://www.youtube.com/watch?v=fJ9rUzIMcZQ&index=14&list=RDdQw4w9WgXcQ
