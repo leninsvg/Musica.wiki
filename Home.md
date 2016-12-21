@@ -86,3 +86,6 @@ https://www.youtube.com/watch?v=otCpCn0l4Wo&index=27&list=RDdQw4w9WgXcQ
 
 The White Stripes - 'Seven Nation Army'
 https://www.youtube.com/watch?v=0J2QdDbelmY&list=RDdQw4w9WgXcQ&index=27
+
+Queen - I Want To Break Free (Official Video)
+https://www.youtube.com/watch?v=f4Mc-NYPHaQ&index=25&list=RDdQw4w9WgXcQ
