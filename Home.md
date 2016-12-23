@@ -95,3 +95,6 @@ https://www.youtube.com/watch?v=jj2XXrvjBvM&list=RDjj2XXrvjBvM#t=1
 
 Obie Bermudez - Antes
 https://www.youtube.com/watch?v=bnS03AYIKp4&list=RDjj2XXrvjBvM&index=3
+
+La Secta - La Locura Automática
+https://www.youtube.com/watch?v=FhloTzL4mh8&list=RDjj2XXrvjBvM&index=11
