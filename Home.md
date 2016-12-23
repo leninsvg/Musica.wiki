@@ -92,3 +92,6 @@ https://www.youtube.com/watch?v=f4Mc-NYPHaQ&index=25&list=RDdQw4w9WgXcQ
 
 "TOMMY TORRES - NUNCA IMAGINE"
 https://www.youtube.com/watch?v=jj2XXrvjBvM&list=RDjj2XXrvjBvM#t=1
+
+Obie Bermudez - Antes
+https://www.youtube.com/watch?v=bnS03AYIKp4&list=RDjj2XXrvjBvM&index=3
